@@ -2,6 +2,7 @@
 * Speaker
 * Topic
 * Tag
+
 ##  Fields
 * Video URL - gc_sermon_video_url
 * Video File - gc_sermon_video_src
