@@ -1,8 +1,8 @@
-# Associated Taxonomies
+##  Associated Taxonomies
 * Speaker
 * Topic
 * Tag
-# Fields
+##  Fields
 * Video URL - gc_sermon_video_url
 * Video File - gc_sermon_video_src
 * Audio URL - gc_sermon_audio_url
