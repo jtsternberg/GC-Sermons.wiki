@@ -4,4 +4,4 @@ Welcome to the GC-Sermons wiki! This is a plugin for WordPress that provides ser
 Documentation:
 
 1. Basic Usage
-2. Shortcodes
+2. Post Types
