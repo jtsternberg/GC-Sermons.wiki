@@ -1,4 +1,4 @@
-The sermon post type is the center of this plugin's functionality. The post-type has several [associated taxonomies](/jtsternberg/GC-Sermons/wiki/Taxonomies-Overview.md) and [custom fields](/jtsternberg/GC-Sermons/wiki/Custom-Fields-Overview.md) for building out your sermon archive.
+The sermon post type is the center of this plugin's functionality. The post-type has several [associated taxonomies](/jtsternberg/GC-Sermons/wiki/Taxonomies-Overview) and [custom fields](/jtsternberg/GC-Sermons/wiki/Custom-Fields-Overview) for building out your sermon archive.
 
 To truly take advantage of the sermons post-type, GC Sermons comes with a `GCS_Sermon_Post` `WP_Post` wrapper class specifically for posts in the Sermon post-type. You can get an instance of this class using the `gc_get_sermon_post( $post_id )` helper function. This instance provides a lot of the functionality of this plugin in one object.
 

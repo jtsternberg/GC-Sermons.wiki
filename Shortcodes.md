@@ -1,34 +1,44 @@
-The plugin comes with several useful shortcodes. At the bottom, I'll demonstrate how to set up a sermon series archive.
+The plugin comes with several useful shortcodes. Each shortcode has a button for inserting/configuring the shortcode via a configuration modal.
 
-#### `'sermon_play_button'` - Play Button Shortcode
+At the bottom, I'll demonstrate how to set up a sermon series archive using the shortcodes on a page.
+
+#### Play Button Shortcode
+`[sermon_play_button]`
 
 Outputs a button to open the Sermon video in a modal.
 
-####  `'gc_recent_series'` - Recent Series Shortcode
+#### Recent Series Shortcode
+ `[gc_recent_series]`
 
 Output a list of most recent Sermon Series.
 
-####  `'gc_recent_speaker'` - Recent Speaker Shortcode
+#### Recent Speaker Shortcode
+ `[gc_recent_speaker]`
 
 Output a list of most recent Speakers.
 
-####  `'gc_related_links'` - Related Links Shortcode
+#### Related Links Shortcode
+ `[gc_related_links]`
 
 Outputs the list of related links associated with a sermon.
 
-####  `'gc_video_player'` - Series Shortcode
+#### Series Shortcode
+ `[gc_video_player]`
 
 Outputs the video player associated with a sermon.
 
-####  `'gc_audio_player'` - Sermons Shortcode
+#### Sermons Shortcode
+ `[gc_audio_player]`
 
 Outputs the audio player associated with a sermon.
 
-####  `'gc_series'` - Series Shortcode
+#### Series Shortcode
+ `[gc_series]`
 
 Outputs a paginated list of all Sermon Series, in reverse chronological order.
 
-####  `'gc_sermons'` - Sermons Shortcode
+#### Sermons Shortcode
+ `[gc_sermons]`
 
 Flexible shortcode which outputs a paginated list of all sermons, optionally filtered by Sermon Series or Speaker.
 
@@ -37,13 +47,13 @@ Flexible shortcode which outputs a paginated list of all sermons, optionally fil
 All shortcodes have an equivelant action, so instead of using `do_shortcode()` in your theme, you can call `do_action()`. For example, to output the 8 most recent Sermons in the same Sermon Series, you could put the following in your single template file below the `the_content()` call:
 
 ```php
-do_action( 'gc_sermons', array(
+<?php do_action( 'gc_sermons', array(
 	'per_page' => 8,
 	'related_series' => 'this',
 	'content' => '',
 	'thumbnail_size' => 'medium',
 	'number_columns' => 4,
-) );
+) ); ?>
 ```
 
 ### Series Archive Page - Using the shortcodes
