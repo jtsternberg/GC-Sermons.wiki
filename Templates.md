@@ -14,3 +14,46 @@ function gc_related_links_maybe_ol( $output ) {
 }
 add_filter( 'template_output_for_related-links.php', 'gc_related_links_maybe_ol' );
 ```
+
+## Theme Templates
+
+Also keep in mind that GC Sermons uses WordPress custom post-types and custom taxonomies, so you can create these templates to manage the display of the singular/archive views in your theme.
+
+### Sermon Post Type
+
+* [Codex docs on post-type templates](https://codex.wordpress.org/Post_Type_Templates)
+* [Theme Handbook docs on post-type templates](https://developer.wordpress.org/themes/template-files-section/custom-post-type-template-files/)
+
+*Templates*
+
+* `single-gc-sermons.php` - Single
+* `archive-gc-sermons.php` - Archive
+
+### Taxonomies
+
+* [Theme Handbook docs on taxonomy templates](https://developer.wordpress.org/themes/template-files-section/taxonomy-templates/)
+
+*Sermon Series Templates*
+
+* `taxonomy-gc-sermon-series-{term}.php` - Single Term Archive
+* `taxonomy-gc-sermon-series.php` - All Terms Archive
+
+*Speaker Templates*
+
+* `taxonomy-gcs-speaker-{term}.php` - Single Term Archive
+* `taxonomy-gcs-speaker.php` - All Terms Archive
+
+*Topic Templates*
+
+* `taxonomy-gcs-topic-{term}.php` - Single Term Archive
+* `taxonomy-gcs-topic.php` - All Terms Archive
+
+*Tag Templates*
+
+* `taxonomy-gcs-tag-{term}.php` - Single Term Archive
+* `taxonomy-gcs-tag.php` - All Terms Archive
+
+*Scripture Templates*
+
+* `taxonomy-gcs-scripture-{term}.php` - Single Term Archive
+* `taxonomy-gcs-scripture.php` - All Terms Archive
