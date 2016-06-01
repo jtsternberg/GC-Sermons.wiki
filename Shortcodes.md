@@ -49,7 +49,7 @@ Outputs a search form specifically for searching sermons, sermon series, or both
 
 ### Shortcode Actions
 
-All shortcodes have an equivelant action, so instead of using `do_shortcode()` in your theme, you can call `do_action()`. For example, to output the 8 most recent Sermons in the same Sermon Series, you could put the following in your single template file below the `the_content()` call:
+All shortcodes have an equivalent action, so instead of using `do_shortcode()` in your theme, you can call `do_action()`. For example, to output the 8 most recent Sermons in the same Sermon Series, you could put the following in your single template file below the `the_content()` call:
 
 ```php
 <?php do_action( 'gc_sermons', array(
