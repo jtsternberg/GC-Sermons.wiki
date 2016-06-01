@@ -8,39 +8,44 @@ At the bottom, I'll demonstrate how to set up a sermon series archive using the 
 Outputs a button to open the Sermon video in a modal.
 
 #### Recent Series Shortcode
- `[gc_recent_series]`
+`[gc_recent_series]`
 
 Output a list of most recent Sermon Series.
 
 #### Recent Speaker Shortcode
- `[gc_recent_speaker]`
+`[gc_recent_speaker]`
 
 Output a list of most recent Speakers.
 
 #### Related Links Shortcode
- `[gc_related_links]`
+`[gc_related_links]`
 
 Outputs the list of related links associated with a sermon.
 
 #### Series Shortcode
- `[gc_video_player]`
+`[gc_video_player]`
 
 Outputs the video player associated with a sermon.
 
 #### Sermons Shortcode
- `[gc_audio_player]`
+`[gc_audio_player]`
 
 Outputs the audio player associated with a sermon.
 
 #### Series Shortcode
- `[gc_series]`
+`[gc_series]`
 
 Outputs a paginated list of all Sermon Series, in reverse chronological order.
 
 #### Sermons Shortcode
- `[gc_sermons]`
+`[gc_sermons]`
 
 Flexible shortcode which outputs a paginated list of all sermons, optionally filtered by Sermon Series or Speaker.
+
+#### GC Sermons Search
+`[gc_sermons_search]`
+
+Outputs a search form specifically for searching sermons, sermon series, or both.
 
 ### Shortcode Actions
 
