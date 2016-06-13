@@ -1,4 +1,4 @@
-The Sermon post-type is complemented with several several custom fields for managing various aspects of your sermons.
+The Sermon post-type is complemented with several custom fields for managing various aspects of your sermons.
 
 ### Video/Audio URL
 `'gc_sermon_video_url'` and `'gc_sermon_audio_url'`
