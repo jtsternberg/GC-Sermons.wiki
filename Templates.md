@@ -19,10 +19,13 @@ add_filter( 'template_output_for_related-links.php', 'gc_related_links_maybe_ol'
 
 Also keep in mind that GC Sermons uses WordPress custom post-types and custom taxonomies, so you can create these templates to manage the display of the singular/archive views in your theme.
 
+The templates do not already exist for these pages, to create them see the following articles on Custom Post Type templates. 
+
 ### Sermon Post Type
 
 * [Codex docs on post-type templates](https://codex.wordpress.org/Post_Type_Templates)
 * [Theme Handbook docs on post-type templates](https://developer.wordpress.org/themes/template-files-section/custom-post-type-template-files/)
+* [Nick Schaferhoff's A Detailed Guide To WordPress Custom Page Templates at Smashing Magazine](https://www.smashingmagazine.com/2015/06/wordpress-custom-page-templates/)
 
 *Templates*
 
