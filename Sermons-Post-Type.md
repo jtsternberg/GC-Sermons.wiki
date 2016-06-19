@@ -4,7 +4,7 @@ To truly take advantage of the sermons post-type, GC Sermons comes with a `GCS_S
 
 ### Documentation
 
-First, get the object:
+First, get the Sermon object:
 
 ```php
 $sermon = gc_get_sermon_post( $sermon_post_id );
