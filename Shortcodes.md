@@ -1,4 +1,4 @@
-The plugin comes with several useful shortcodes. Each shortcode has a button for inserting/configuring the shortcode via a configuration modal.
+The plugin comes with several useful shortcodes. Each shortcode has a button for inserting/configuring the shortcode via a configuration modal. All shortcodes also have an equivalent action which is explained towards the end of this page.
 
 At the bottom, I'll demonstrate how to set up a sermon series archive using the shortcodes on a page.
 
