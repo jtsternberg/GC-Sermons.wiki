@@ -49,11 +49,11 @@ Outputs a search form specifically for searching sermons, sermon series, or both
 
 ##### Parameters:
 `'search'     => '',
-'per_page'    => 10,
-'content'     => 'excerpt',
-'remove_thumbnail' => false,
-'thumbnail_size'   => 'medium',
-'number_columns'   => 2`
+  'per_page'    => 10,
+  'content'     => 'excerpt',
+  'remove_thumbnail' => false,
+  'thumbnail_size'   => 'medium',
+  'number_columns'   => 2`
 
 ###### Sermon Specific:
 `'list_offset'     => 0,
