@@ -47,6 +47,26 @@ Flexible shortcode which outputs a paginated list of all sermons, optionally fil
 
 Outputs a search form specifically for searching sermons, sermon series, or both.
 
+##### Parameters:
+`'search'     => '',
+'per_page'    => 10,
+'content'     => 'excerpt',
+'remove_thumbnail' => false,
+'thumbnail_size'   => 'medium',
+'number_columns'   => 2`
+
+###### Sermon Specific:
+`'list_offset'     => 0,
+'wrap_classes'      => '',
+'remove_pagination' => false,
+'related_speaker'   => 0,
+'related_series'    => 0`
+
+###### Series Specific:
+`'remove_description'    => true,
+'sermon_search_args'     => array(),
+'series_search_args'     => array()`
+
 ### Shortcode Actions
 
 All shortcodes have an equivalent action, so instead of using `do_shortcode()` in your theme, you can call `do_action()`. For example, to output the 8 most recent Sermons in the same Sermon Series, you could put the following in your single template file below the `the_content()` call:
