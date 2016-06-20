@@ -40,6 +40,10 @@ function gc_sermon_name_override( $args ) {
 }
 add_filter( 'gcs_post_types_sermon', 'gc_sermon_name_override' );
 ```
+### Additional Notes
+You may need to put these functions inside of the mu-plugins (must use plugins) folder - e.g., /wp-content/mu-plugins/
+
+There is no specific naming you need to follow, something logical might be gc-override-functions.php
 
 ### Add a [CMB2](https://github.com/WebDevStudios/CMB2) field to one of the registered metaboxes
 ---
