@@ -6,3 +6,4 @@ Welcome to the GC Sermons wiki! This is a plugin for WordPress that allows you t
 * [Customization](/jtsternberg/GC-Sermons/wiki/Customization)
 * [Shortcodes](/jtsternberg/GC-Sermons/wiki/Shortcodes)
 * [Templates](/jtsternberg/GC-Sermons/wiki/Templates)
+* [Compatibility Issues](/jsternberg/GC-Sermons/wiki/Compatibility-Issues)
