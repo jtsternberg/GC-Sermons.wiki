@@ -1,3 +1,13 @@
+# Contents of Page
+* Play Button
+* Recent Series
+* Recent Speaker
+* Related Links
+* Series
+* Sermons
+* GC Sermons Search
+* Shortcode Action
+
 The plugin comes with several useful shortcodes. Each shortcode has a button for inserting/configuring the shortcode via a configuration modal. All shortcodes also have an equivalent action which is explained towards the end of this page.
 
 At the bottom, I'll demonstrate how to set up a sermon series archive using the shortcodes on a page.
