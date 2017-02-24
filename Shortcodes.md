@@ -58,24 +58,30 @@ Flexible shortcode which outputs a paginated list of all sermons, optionally fil
 Outputs a search form specifically for searching sermons, sermon series, or both.
 
 ##### Parameters:
-`'search'     => '',
-     'per_page'    => 10,
-     'content'     => 'excerpt',
-     'remove_thumbnail' => false,
-     'thumbnail_size'   => 'medium',
-     'number_columns'   => 2`
+```php
+'search'           => '',
+'per_page'         => 10,
+'content'          => 'excerpt',
+'remove_thumbnail' => false,
+'thumbnail_size'   => 'medium',
+'number_columns'   => 2,
+```
 
 ###### Sermon Specific:
-`'list_offset'     => 0,
+```php
+'list_offset'       => 0,
 'wrap_classes'      => '',
 'remove_pagination' => false,
 'related_speaker'   => 0,
-'related_series'    => 0`
+'related_series'    => 0,
+```
 
 ###### Series Specific:
-`'remove_description'    => true,
-'sermon_search_args'     => array(),
-'series_search_args'     => array()`
+```php
+'remove_description' => true,
+'sermon_search_args' => array(),
+'series_search_args' => array(),
+```
 
 ### Shortcode Actions
 
@@ -83,9 +89,9 @@ All shortcodes have an equivalent action, so instead of using `do_shortcode()` i
 
 ```php
 <?php do_action( 'gc_sermons', array(
-	'per_page' => 8,
+	'per_page'       => 8,
 	'related_series' => 'this',
-	'content' => '',
+	'content'        => '',
 	'thumbnail_size' => 'medium',
 	'number_columns' => 4,
 ) ); ?>
